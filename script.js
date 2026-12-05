@@ -1,7 +1,19 @@
+document.documentElement.classList.add("js");
+
+const terminalIntro = window.matchMedia("(min-width: 761px) and (prefers-reduced-motion: no-preference)");
+if (terminalIntro.matches) {
+    try {
+        const key = "portfolio:terminal-intro";
+        if (window.sessionStorage.getItem(key) !== "seen") {
+            window.sessionStorage.setItem(key, "seen");
+            document.documentElement.classList.add("has-terminal-intro");
+        }
+    } catch {
+        // The static composition is the fallback when storage is not available.
+    }
+}
+
 const currentYear = document.querySelector("#current-year");
-const revealItems = document.querySelectorAll(
-    ".hero-copy, .hero-card, .content-block, .highlight-band, .process-section, .projects-section, .timeline article, .tools-section, .contact-card"
-);
 const navToggle = document.querySelector(".nav-toggle");
 const siteNav = document.querySelector("#site-nav");
 const navLinks = document.querySelectorAll("#site-nav a");
@@ -111,30 +123,3 @@ copyButtons.forEach((button) => {
         }, 2200);
     });
 });
-
-if ("IntersectionObserver" in window && revealItems.length > 0) {
-    const observer = new IntersectionObserver(
-        (entries) => {
-            entries.forEach((entry) => {
-                if (!entry.isIntersecting) {
-                    return;
-                }
-
-                entry.target.classList.add("is-visible");
-                observer.unobserve(entry.target);
-            });
-        },
-        {
-            threshold: 0.16,
-            rootMargin: "0px 0px -40px 0px"
-        }
-    );
-
-    revealItems.forEach((item, index) => {
-        item.style.setProperty("--reveal-delay", `${Math.min(index * 70, 560)}ms`);
-        item.classList.add("reveal");
-        observer.observe(item);
-    });
-} else {
-    revealItems.forEach((item) => item.classList.add("is-visible"));
-}

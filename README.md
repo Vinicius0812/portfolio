@@ -10,6 +10,7 @@ Site estático do portfólio pessoal de Vinícius Araujo Ribeiro, com foco em fr
 
 ## Projetos destacados
 
+- Eleazar: orquestrador local de agentes de programação, apresentado no terminal ilustrativo
 - Elixir e Elixir API: app mobile de catálogo de drinks com API REST
 - MailRecon: CLI educacional em Python para validação/recon ético de e-mails
 - Alfred CLI: CLI em Go para automação de tarefas de projeto com YAML
@@ -21,7 +22,7 @@ Site estático do portfólio pessoal de Vinícius Araujo Ribeiro, com foco em fr
 - E-mail com cópia para área de transferência e feedback acessível
 - Seção "Como funciona" para explicar o processo de atendimento
 - Metadados básicos de compartilhamento e SEO para GitHub Pages
-- Animações reduzidas em cards de texto e suporte a `prefers-reduced-motion`
+- Malha decorativa localizada no destaque do Eleazar; animações breves, sem repetição e desativadas no celular e com `prefers-reduced-motion`
 
 ## Como testar
 

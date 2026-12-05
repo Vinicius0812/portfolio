@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Syne:wght@500;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
         rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -55,10 +55,11 @@
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#top">Ir para o conteúdo</a>
     <div class="page-shell">
         <header class="site-header">
             <a class="brand" href="#top" aria-label="Página inicial de Vinícius Araujo Ribeiro">
-                <span class="brand-mark">VA</span>
+                <span class="brand-mark" aria-hidden="true">&gt;_</span>
                 <span class="brand-text">Vinícius Araujo Ribeiro</span>
             </a>
 
@@ -77,45 +78,181 @@
             </nav>
         </header>
 
-        <main id="top">
+        <main id="top" tabindex="-1">
             <section class="hero section-grid">
                 <div class="hero-copy">
-                    <p class="eyebrow">Analista de sistemas web • Freelance</p>
-                    <h1>
-                        Sites, APIs e ajustes
-                        <span>com entrega clara.</span>
-                    </h1>
-                    <p class="hero-text">
-                        Sou Vinícius Araujo Ribeiro, analista de sistemas web. Ajudo em landing pages, ajustes
-                        de interface, correções de bugs, APIs simples, integrações, automações e manutenção
-                        de sistemas existentes, sempre com escopo claro e comunicação objetiva.
-                    </p>
-
+                    <p class="eyebrow">Desenvolvimento web <span aria-hidden="true">/</span> Segurança</p>
+                    <h1>Código que funciona. <span>Segurança que importa.</span></h1>
+                    <p class="hero-text">Sou Vinícius, analista de sistemas. Trabalho com ajustes em sites, integrações e automação, com foco em segurança aplicada.</p>
                     <div class="hero-actions">
-                        <a
-                            class="button button-primary"
-                            href="https://wa.me/5534992284255?text=Ol%C3%A1%2C%20Vin%C3%ADcius%21%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar%20sobre%20uma%20demanda.%20%C3%89%20sobre%3A%20%5Bsite%2FAPI%2Fbug%2Fautoma%C3%A7%C3%A3o%5D.%20Prazo%20aproximado%3A%20%5Bdata%5D."
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Pedir orçamento pelo WhatsApp
-                        </a>
-                        <a class="button button-secondary" href="#projetos">Ver projetos</a>
+                        <a class="button button-primary" href="#projetos">Ver projetos <span aria-hidden="true">→</span></a>
+                        <a class="button button-secondary" href="#contato">Pedir orçamento</a>
+                    </div>
+                </div>
+                <div class="hero-feature">
+                    <div class="terminal-mesh" aria-hidden="true">
+                        <span>0 1 { + / 0 1 _</span>
+                        <span>1 / 0 } 1 : 0 &gt;</span>
+                        <span>{ <b>0</b> 1 _ / 0 1 }</span>
+                        <span>1 &lt; 0 1 } 0 : 1</span>
+                        <span>/ 0 { 1 _ 0 1 +</span>
+                        <span>0 1 / } 0 &gt; 1 _</span>
+                        <span>1 : <b>{</b> 0 1 / 0 }</span>
+                        <span>0 _ 1 / 0 &gt; 1 :</span>
+                        <span>{ 1 0 / } 1 + 0</span>
+                        <span>1 0 _ &gt; / 1 0 }</span>
+                    </div>
+                    <article class="hero-terminal" aria-labelledby="eleazar-title">
+                        <div class="terminal-bar">
+                            <span class="terminal-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span>Projeto em destaque</span>
+                        </div>
+                        <div class="terminal-content">
+                            <h2 id="eleazar-title">Eleazar</h2>
+                            <div class="terminal-demo" aria-hidden="true">
+                                <code><span class="terminal-prompt">$</span> eleazar plan "Revisar projeto"</code>
+                                <code class="terminal-flow"><span class="terminal-prompt">›</span> Tarefa → Agentes → Revisão</code>
+                                <span class="terminal-cursor"></span>
+                            </div>
+                            <p>Orquestrador local para agentes de programação. Organize tarefas e revise o que mudou no código.</p>
+                            <a class="text-link" href="https://github.com/Vinicius0812/eleazar" target="_blank" rel="noopener noreferrer">Ver Eleazar no GitHub <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="projects-section" id="projetos">
+                <div class="section-heading">
+                    <div>
+                            <h2>Projetos selecionados</h2>
                     </div>
                 </div>
 
-                <aside class="hero-card">
-                    <p class="card-label">Como posso ajudar</p>
-                    <ul>
-                        <li>Criação e ajustes em páginas web com HTML, CSS e JavaScript.</li>
-                        <li>APIs, integrações e automações para tarefas recorrentes.</li>
-                        <li>Manutenção evolutiva e correção de problemas em sistemas já existentes.</li>
-                    </ul>
-                    <div class="hero-note">
-                        <span class="note-line"></span>
-                        <p>Uberaba - MG • Atendimento remoto para demandas simples e de escopo fechado.</p>
-                    </div>
-                </aside>
+                <div class="projects-grid">
+                    <article class="project-card case-card">
+                        <div class="case-body">
+                            <h3>Alfred CLI: tarefas de projeto em YAML</h3>
+                            <p>
+                                Ferramenta open source em Go para automatizar rotinas de projeto com configuração
+                                versionada em YAML, validação de ambiente, inicialização de config e mensagens em
+                                inglês e português.
+                            </p>
+                        </div>
+
+                        <details class="case-details">
+                            <summary>O que o projeto demonstra</summary>
+                            <div class="case-block">
+                                <ul class="case-list">
+                                    <li>Tooling para desenvolvedores com binário nativo.</li>
+                                    <li>Validação de configuração, testes e scripts de instalação.</li>
+                                    <li>Planejamento de produto pequeno com escopo incremental.</li>
+                                </ul>
+                            </div>
+
+                            <div class="case-meta">
+                                <span>Go</span>
+                                <span>YAML</span>
+                                <span>GitHub Actions</span>
+                            </div>
+                        </details>
+
+                        <div class="project-links">
+                            <a href="https://github.com/Vinicius0812/alfred-cli" target="_blank" rel="noopener noreferrer">Repositório</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card case-card">
+                        <div class="case-body">
+                            <h3>Elixir: catálogo mobile de drinks</h3>
+                            <p>
+                                Aplicativo React Native com Expo para navegação em catálogo de coquetelaria,
+                                com busca, detalhes, autenticação, favoritos e fallback local quando a API
+                                não está disponível.
+                            </p>
+                        </div>
+
+                        <details class="case-details">
+                            <summary>O que o projeto demonstra</summary>
+                            <div class="case-block">
+                                <ul class="case-list">
+                                    <li>App mobile com navegação, estado global e armazenamento seguro.</li>
+                                    <li>API REST com NestJS, Prisma, PostgreSQL, JWT e validação.</li>
+                                    <li>Integração entre front-end, back-end e modelagem de dados.</li>
+                                </ul>
+                            </div>
+
+                            <div class="case-meta">
+                                <span>React Native</span>
+                                <span>NestJS</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </details>
+
+                        <div class="project-links">
+                            <a href="https://github.com/Vinicius0812/elixir" target="_blank" rel="noopener noreferrer">App</a>
+                            <a href="https://github.com/Vinicius0812/elixir-api" target="_blank" rel="noopener noreferrer">API</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card case-card">
+                        <div class="case-body">
+                            <h3>Manutenção e evolução de sistema existente</h3>
+                            <p>
+                                Experiência corporativa aplicada como case anônimo: manutenção de sistema web,
+                                análise de bugs, ajustes em telas, refatorações pontuais e apoio em integrações,
+                                sem expor código, URLs internas ou dados sensíveis.
+                            </p>
+                        </div>
+
+                        <details class="case-details">
+                            <summary>O que o projeto demonstra</summary>
+                            <div class="case-block">
+                                <ul class="case-list">
+                                    <li>Leitura de código legado e entendimento de regras de negócio.</li>
+                                    <li>Correções com baixo risco em sistemas em uso.</li>
+                                    <li>Comunicação técnica para transformar problema em entrega pequena e verificável.</li>
+                                </ul>
+                            </div>
+
+                            <div class="case-meta">
+                                <span>PHP</span>
+                                <span>JavaScript</span>
+                                <span>Manutenção</span>
+                            </div>
+                        </details>
+                    </article>
+
+                    <article class="project-card case-card">
+                        <div class="case-body">
+                            <h3>MailRecon: validação ética de e-mails</h3>
+                            <p>
+                                CLI em Python para estudo de recon e validação de e-mails com fontes públicas,
+                                consultas DNS/MX, integração opcional com HIBP e relatórios em JSON e Markdown.
+                            </p>
+                        </div>
+
+                        <details class="case-details">
+                            <summary>O que o projeto demonstra</summary>
+                            <div class="case-block">
+                                <ul class="case-list">
+                                    <li>Arquitetura modular de CLI com Typer e serviços separados.</li>
+                                    <li>Tratamento de erros, configuração por ambiente e testes com pytest.</li>
+                                    <li>Cuidado ético: sem validação intrusiva, abuso de SMTP ou enumeração não autorizada.</li>
+                                </ul>
+                            </div>
+
+                            <div class="case-meta">
+                                <span>Python</span>
+                                <span>Typer</span>
+                                <span>pytest</span>
+                            </div>
+                        </details>
+
+                        <div class="project-links">
+                            <a href="https://github.com/Vinicius0812/mailrecon" target="_blank" rel="noopener noreferrer">Repositório</a>
+                        </div>
+                    </article>
+                </div>
             </section>
 
             <section class="section-grid content-block" id="sobre">
@@ -138,7 +275,7 @@
                 </div>
             </section>
 
-            <section class="highlight-band" id="servicos">
+            <section class="highlight-band" id="servicos" aria-label="Serviços">
                 <article>
                     <p class="band-number">01</p>
                     <h3>Landing pages e ajustes</h3>
@@ -182,202 +319,6 @@
                         <span>04</span>
                         <h3>Entrego com comunicação objetiva</h3>
                         <p>Envio atualizações, explico decisões importantes e deixo próximos passos claros.</p>
-                    </article>
-                </div>
-            </section>
-
-            <section class="projects-section" id="projetos">
-                <div class="section-heading">
-                    <div>
-                        <p class="section-kicker">Casos em destaque</p>
-                        <h2>Projetos reais que mostram como aplico tecnologia na prática.</h2>
-                    </div>
-                    <p>
-                        Cada case resume o problema trabalhado, a solução construída, as tecnologias usadas
-                        e o que ele demonstra para um freela de desenvolvimento web.
-                    </p>
-                </div>
-
-                <div class="projects-grid projects-grid-rich">
-                    <article class="project-card project-card-featured case-card">
-                        <div class="case-top">
-                            <p class="project-tag">Projeto 01 • App mobile + API</p>
-                            <div class="case-index">01</div>
-                        </div>
-
-                        <div class="case-visual case-visual-dashboard" aria-hidden="true">
-                            <span class="visual-bar"></span>
-                            <span class="visual-bar"></span>
-                            <span class="visual-bar"></span>
-                            <div class="visual-panel">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-                        </div>
-
-                        <div class="case-body">
-                            <h3>Elixir: catálogo mobile de drinks</h3>
-                            <p>
-                                Aplicativo React Native com Expo para navegação em catálogo de coquetelaria,
-                                com busca, detalhes, autenticação, favoritos e fallback local quando a API
-                                não está disponível.
-                            </p>
-                        </div>
-
-                        <div class="case-block">
-                            <p class="case-label">O que demonstra</p>
-                            <ul class="case-list">
-                                <li>App mobile com navegação, estado global e armazenamento seguro.</li>
-                                <li>API REST com NestJS, Prisma, PostgreSQL, JWT e validação.</li>
-                                <li>Integração entre front-end, back-end e modelagem de dados.</li>
-                            </ul>
-                        </div>
-
-                        <div class="case-meta">
-                            <span>React Native</span>
-                            <span>NestJS</span>
-                            <span>PostgreSQL</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/Vinicius0812/elixir" target="_blank" rel="noopener noreferrer">App</a>
-                            <a href="https://github.com/Vinicius0812/elixir-api" target="_blank" rel="noopener noreferrer">API</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card case-card">
-                        <div class="case-top">
-                            <p class="project-tag">Projeto 02 • CLI educacional</p>
-                            <div class="case-index">02</div>
-                        </div>
-
-                        <div class="case-visual case-visual-security" aria-hidden="true">
-                            <div class="visual-ring"></div>
-                            <div class="visual-ring visual-ring-inner"></div>
-                            <div class="visual-core"></div>
-                        </div>
-
-                        <div class="case-body">
-                            <h3>MailRecon: validação ética de e-mails</h3>
-                            <p>
-                                CLI em Python para estudo de recon e validação de e-mails com fontes públicas,
-                                consultas DNS/MX, integração opcional com HIBP e relatórios em JSON e Markdown.
-                            </p>
-                        </div>
-
-                        <div class="case-block">
-                            <p class="case-label">O que demonstra</p>
-                            <ul class="case-list">
-                                <li>Arquitetura modular de CLI com Typer e serviços separados.</li>
-                                <li>Tratamento de erros, configuração por ambiente e testes com pytest.</li>
-                                <li>Cuidado ético: sem validação intrusiva, abuso de SMTP ou enumeração não autorizada.</li>
-                            </ul>
-                        </div>
-
-                        <div class="case-meta">
-                            <span>Python</span>
-                            <span>Typer</span>
-                            <span>pytest</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/Vinicius0812/mailrecon" target="_blank" rel="noopener noreferrer">Repositório</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card case-card case-card-accent">
-                        <div class="case-top">
-                            <p class="project-tag">Projeto 03 • Automação para devs</p>
-                            <div class="case-index">03</div>
-                        </div>
-
-                        <div class="case-visual case-visual-terminal" aria-hidden="true">
-                            <div class="visual-window-top">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-                            <div class="terminal-lines">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-                        </div>
-
-                        <div class="case-body">
-                            <h3>Alfred CLI: tarefas de projeto em YAML</h3>
-                            <p>
-                                Ferramenta open source em Go para automatizar rotinas de projeto com configuração
-                                versionada em YAML, validação de ambiente, inicialização de config e mensagens em
-                                inglês e português.
-                            </p>
-                        </div>
-
-                        <div class="case-block">
-                            <p class="case-label">O que demonstra</p>
-                            <ul class="case-list">
-                                <li>Tooling para desenvolvedores com binário nativo.</li>
-                                <li>Validação de configuração, testes e scripts de instalação.</li>
-                                <li>Planejamento de produto pequeno com escopo incremental.</li>
-                            </ul>
-                        </div>
-
-                        <div class="case-meta">
-                            <span>Go</span>
-                            <span>YAML</span>
-                            <span>GitHub Actions</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/Vinicius0812/alfred-cli" target="_blank" rel="noopener noreferrer">Repositório</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card case-card">
-                        <div class="case-top">
-                            <p class="project-tag">Caso 04 • Sistema web corporativo</p>
-                            <div class="case-index">04</div>
-                        </div>
-
-                        <div class="case-visual case-visual-window" aria-hidden="true">
-                            <div class="visual-window-top">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-                            <div class="visual-window-grid">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-                        </div>
-
-                        <div class="case-body">
-                            <h3>Manutenção e evolução de sistema existente</h3>
-                            <p>
-                                Experiência corporativa aplicada como case anônimo: manutenção de sistema web,
-                                análise de bugs, ajustes em telas, refatorações pontuais e apoio em integrações,
-                                sem expor código, URLs internas ou dados sensíveis.
-                            </p>
-                        </div>
-
-                        <div class="case-block">
-                            <p class="case-label">O que demonstra</p>
-                            <ul class="case-list">
-                                <li>Leitura de código legado e entendimento de regras de negócio.</li>
-                                <li>Correções com baixo risco em sistemas em uso.</li>
-                                <li>Comunicação técnica para transformar problema em entrega pequena e verificável.</li>
-                            </ul>
-                        </div>
-
-                        <div class="case-meta">
-                            <span>PHP</span>
-                            <span>JavaScript</span>
-                            <span>Manutenção</span>
-                        </div>
                     </article>
                 </div>
             </section>
@@ -482,7 +423,7 @@
         </main>
 
         <footer class="site-footer">
-            <p>© <span id="current-year"></span> Vinícius Araujo Ribeiro. Portfólio profissional.</p>
+            <p>© <span id="current-year">2026</span> Vinícius Araujo Ribeiro. Portfólio profissional.</p>
         </footer>
     </div>
 
